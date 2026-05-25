@@ -18,7 +18,7 @@ export default function Footer() {
                 Structured Hindi Learning for Tamil Learners
               </span>
             </Link>
-            
+
             <p className="font-body text-sm text-brand-text-secondary leading-relaxed max-w-sm">
               Knowledge Duniya is a structured, trust-focused Hindi learning platform designed specifically for Tamil learners. We prioritize academic integrity, practical communication skills, and serious mentor-led guidance.
             </p>
@@ -87,7 +87,7 @@ export default function Footer() {
         <div className="border-t border-brand-blue-medium pt-8 flex flex-col md:flex-row items-center justify-between gap-4">
           <div className="flex items-center gap-4">
             <a
-              href="https://youtube.com/@knowledgeduniya"
+              href="https://www.youtube.com/@knowledgeduniya963"
               target="_blank"
               rel="noopener noreferrer"
               className="text-brand-text-secondary hover:text-red-600 transition-colors flex items-center gap-1 text-sm font-medium"
